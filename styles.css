@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html {
+  font-family: Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(15deg, lightblue, coral, pink);
+}
+
+h2 {
+  font-size: 2rem;
+  color: #fff;
+  text-shadow: 1px 1px 1px #252525;
+}
+
+.container {
+  width: 100%;
+  max-width: 660px;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.5rem;
+}
+
+form .input-field {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+input {
+  padding: .5rem 1rem;
+  border-radius: .5rem;
+  border: none;
+  box-shadow: 1px 1px 1px #25252560;
+  width: 280px;
+  flex: 1 1 250px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+.search-btn {
+  background-color: blueviolet;
+  border: none;
+  border-radius: .5rem;
+  padding: .5rem 1rem;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  flex: 1 1 90px;
+  box-shadow: 2px 2px 2px #25252580;
+
+}
+
+.show-my-contacts {
+  margin: .5rem 1rem;
+  padding: .6rem 1rem;
+  background-color: rgb(134, 210, 134);
+  border-radius: .6rem;
+  border: none;
+  box-shadow: 2px 2px 2px #25252580;
+  font-weight: bold;
+  color: #fff;
+  font-size: 1rem;
+}
+
+button:active {
+  box-shadow: none;
+  border-radius: unset;
+}
