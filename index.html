@@ -9,17 +9,23 @@
 <body>
   
   <h2>Contacts</h2>
-  <form action="#" method="get">
-    <label for="search-input">
-      <input type="text" 
-        name="search-input" 
-        id="search-input" 
-        placeholder="enter your contact">
-    </label>
-    <button class="search-btn">Search</button>
-  </form>
+  <div class="container">
+    <form action="#" method="get">
+      <label for="search-input">
+        <input type="text" 
+          name="search-input" 
+          id="search-input" 
+          placeholder="enter your contact">
+      </label>
+      <button class="search-btn">Search</button>
+    </form>
   
-  <button class="show-my-contacts">Show my Contacts</button>
+    <div class="output">
+      <!--contact's info showing here-->
+    </div>
+    
+    <button class="show-my-contacts">Show my Contacts</button>
+  </div>
 
   <script src="script.js"></script>
 </body>
